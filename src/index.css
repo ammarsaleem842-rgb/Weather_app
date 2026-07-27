@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font: 'Inter', sans-serif;
+
+  /* === DARK THEME (default) === */
+  --bg-primary: #161616;
+  --bg-secondary: #1c1c1c;
+  --bg-card: #1f1f1f;
+  --bg-card-hover: #272727;
+  --bg-sidebar: #161616;
+  --border: rgba(255,255,255,0.07);
+  --border-card: rgba(255,255,255,0.09);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255,255,255,0.48);
+  --text-muted: rgba(255,255,255,0.28);
+  --icon-active: #ffffff;
+  --icon-inactive: rgba(255,255,255,0.32);
+  --btn-dl-bg: rgba(255,255,255,0.11);
+  --btn-dl-text: #ffffff;
+  --btn-dl-border: rgba(255,255,255,0.16);
+  --search-bg: rgba(255,255,255,0.07);
+  --highlight-sidebar: rgba(255,255,255,0.09);
+  --badge-danger-bg: #C97B1A;
+  --badge-danger-text: #fff;
+  --recently-item-bg: rgba(255,255,255,0.04);
+  --recently-item-hover: rgba(255,255,255,0.08);
+  --hourly-highlight: rgba(255,255,255,0.07);
+  --scrollbar: rgba(255,255,255,0.08);
+}
+
+[data-theme="light"] {
+  /* === LIGHT THEME === */
+  --bg-primary: #f0f2f5;
+  --bg-secondary: #e4e7ec;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8f9fa;
+  --bg-sidebar: #ffffff;
+  --border: rgba(0,0,0,0.06);
+  --border-card: rgba(0,0,0,0.08);
+  --text-primary: #111111;
+  --text-secondary: rgba(0,0,0,0.5);
+  --text-muted: rgba(0,0,0,0.35);
+  --icon-active: #111111;
+  --icon-inactive: rgba(0,0,0,0.35);
+  --btn-dl-bg: #111111;
+  --btn-dl-text: #ffffff;
+  --btn-dl-border: transparent;
+  --search-bg: rgba(0,0,0,0.06);
+  --highlight-sidebar: rgba(0,0,0,0.06);
+  --badge-danger-bg: #C97B1A;
+  --badge-danger-text: #fff;
+  --recently-item-bg: rgba(0,0,0,0.03);
+  --recently-item-hover: rgba(0,0,0,0.06);
+  --hourly-highlight: rgba(0,0,0,0.04);
+  --scrollbar: rgba(0,0,0,0.1);
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  height: 100%;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--scrollbar); border-radius: 2px; }
